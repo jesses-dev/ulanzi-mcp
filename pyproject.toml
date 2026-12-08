@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [
-    { name = "Jesse", email = "jesse@example.com" }
+    { name = "Jesse", email = "jesse@jesses.dev" }
 ]
 keywords = ["mcp", "ulanzi", "awtrix", "pixel-clock", "smart-home"]
 classifiers = [
