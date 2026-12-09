@@ -1,1 +1,5 @@
 .logs/
+
+# runtime state and corruption artifacts
+storage.sqlite3*
+*.corrupt-*
